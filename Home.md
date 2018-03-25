@@ -6,7 +6,7 @@
 > ## Amazon(AWS) with Machine Learning 
 >> Fulfilment & Logistics
 >>> 로봇 키바 
-![]http://www.kinews.net/news/photo/201606/70965_85974_5432.JPG)
+![](http://www.kinews.net/news/photo/201606/70965_85974_5432.JPG)
 >>>> - 소개 : 고객이 주문한 물품을 포장 직원에게 운반해주는 로봇  
 >>>> - 키바는 같은 카테고리 물품뿐만 아니라 같이 자주 주문되는 물건도 운반 
 >>>> - 약 3000개 이상의 로봇이 안 부딪히고 운반 할 수 있는 학습 기반의 로직 존재
