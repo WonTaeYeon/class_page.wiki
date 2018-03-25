@@ -3,18 +3,20 @@
 >> - Amazon이 운영하는 전 세계 시자의 독보적인 1위를 자랑하는 **클라우드 컴퓨팅 플랫폼**
 >> - IT 인프라 구축에 필요한 온갖 서비스들을 제공
 >> - **AWS**에서 제공하는 모든 서비스는 API로 제어가능
-> ## Amazon(AWS) with Machine Learning 
->> Fulfilment & Logistics
->>> 로봇 키바 
+> ## Amazon(AWS) with Machine Learning ##
+>> ### Fulfilment & Logistics ###
+>>> Kiva
 ![](http://www.kinews.net/news/photo/201606/70965_85974_5432.JPG)
 >>>> - 소개 : 고객이 주문한 물품을 포장 직원에게 운반해주는 로봇  
 >>>> - 키바는 같은 카테고리 물품뿐만 아니라 같이 자주 주문되는 물건도 운반 
 >>>> - 약 3000개 이상의 로봇이 안 부딪히고 운반 할 수 있는 학습 기반의 로직 존재
 >>>> 관련영상 : https://www.youtube.com/watch?v=gQpMDdJmbNs
 >>>>
->> Search & Discovery 
->>> 그룹핑
+>> ### Search & Discovery ### 
+>>> Grouping
 ![](https://www.tastehit.com/blog/content/images/2016/02/amazon.png)
 >>>> - 해당 제품을 구매한 고객이 어떤 제품을 좋아할지에 대한 그룹핑
 >>>> - 해당 제품을 구매한 고객이 어떤 관심사를 가진 그룹에 포함될까하는 내용에 대한 그룹핑
->>>
+>> ### Existing Products ###
+>>> Amazon Prime Video
+
