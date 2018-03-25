@@ -13,4 +13,8 @@
 >>>> 관련영상 : https://www.youtube.com/watch?v=gQpMDdJmbNs
 >>>>
 >> Search & Discovery 
-
+>>> 그룹핑
+![](https://www.tastehit.com/blog/content/images/2016/02/amazon.png)
+>>>> - 해당 제품을 구매한 고객이 어떤 제품을 좋아할지에 대한 그룹핑
+>>>> - 해당 제품을 구매한 고객이 어떤 관심사를 가진 그룹에 포함될까하는 내용에 대한 그룹핑
+>>>
