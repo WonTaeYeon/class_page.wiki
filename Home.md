@@ -36,3 +36,4 @@
 > ## Machine Learning for Vision
 >> ### Amazon Rekognition 
 >>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-19-638.jpg?cb=1517358896)
+>>>> - 다양한 이미지에서 원하는 객체를 인식하는 서비스 
