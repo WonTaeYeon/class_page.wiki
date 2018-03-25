@@ -33,3 +33,6 @@
 >> ### Amazon ML Stack ###
 ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-16-638.jpg?cb=1517358896)
 * * *
+> ## Machine Learning for Vision
+>> ### Amazon Rekognition 
+>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-19-638.jpg?cb=1517358896)
