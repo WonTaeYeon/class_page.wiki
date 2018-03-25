@@ -30,3 +30,6 @@
 >>>> - 드론 배달을 위한 머신러닝 메커니즘 구측 
 >>>> - Alexa을 이용한 IoT UI 구축
 >>>> - 복합 서비스를 제공하는 디바이스
+>> ### Amazon ML Stack ###
+![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-16-638.jpg?cb=1517358896)
+* * *
