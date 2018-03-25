@@ -22,3 +22,11 @@
 >>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-10-638.jpg?cb=1517358896)
 >>>> Amzon X-Ray services
 >>>> - 옛날 작품에서도 컴퓨터 비전과 머신 러닝을 활용하여 해당 기술을 적용
+>> ### New Products ###
+>>> New services
+>>>> ![](https://images-na.ssl-images-amazon.com/images/G/01/112715/download/prime-air_01.jpg)
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-12-638.jpg?cb=1517358896)
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-13-638.jpg?cb=1517358896)
+>>>> - 드론 배달을 위한 머신러닝 메커니즘 구측 
+>>>> - Alexa을 이용한 IoT UI 구축
+>>>> - 복합 서비스를 제공하는 디바이스
