@@ -6,7 +6,7 @@
 > ## Amazon(AWS) with Machine Learning ##
 >> ### Fulfilment & Logistics ###
 >>> Kiva
-![](http://www.kinews.net/news/photo/201606/70965_85974_5432.JPG)
+- ![](http://www.kinews.net/news/photo/201606/70965_85974_5432.JPG)
 >>>> - 소개 : 고객이 주문한 물품을 포장 직원에게 운반해주는 로봇  
 >>>> - 키바는 같은 카테고리 물품뿐만 아니라 같이 자주 주문되는 물건도 운반 
 >>>> - 약 3000개 이상의 로봇이 안 부딪히고 운반 할 수 있는 학습 기반의 로직 존재
@@ -14,7 +14,7 @@
 >>>>
 >> ### Search & Discovery ### 
 >>> Grouping
-![](https://www.tastehit.com/blog/content/images/2016/02/amazon.png)
+- ![](https://www.tastehit.com/blog/content/images/2016/02/amazon.png)
 >>>> - 해당 제품을 구매한 고객이 어떤 제품을 좋아할지에 대한 그룹핑
 >>>> - 해당 제품을 구매한 고객이 어떤 관심사를 가진 그룹에 포함될까하는 내용에 대한 그룹핑
 >> ### Existing Products ###
