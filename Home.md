@@ -19,5 +19,6 @@
 >>>> - 해당 제품을 구매한 고객이 어떤 관심사를 가진 그룹에 포함될까하는 내용에 대한 그룹핑
 >> ### Existing Products ###
 >>> Amazon Prime Video
->>>>![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-10-638.jpg?cb=1517358896)
-
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-10-638.jpg?cb=1517358896)
+>>>> Amzon X-Ray services
+>>>> - 옛날 작품에서도 컴퓨터 비전과 머신 러닝을 활용하여 해당 기술을 적용
