@@ -33,8 +33,8 @@
 >> ### Amazon ML Stack ###
 ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-16-638.jpg?cb=1517358896)
 * * *
-> ## Machine Learning for Vision
->> ### Amazon Rekognition 
+> ## Machine Learning for Vision ##
+>> ### Amazon Rekognition ###
 >>> ##### Image version #####
 >>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-19-638.jpg?cb=1517358896)
 >>>>> - 다양한 이미지에서 원하는 객체를 인식하는 서비스 
@@ -51,3 +51,19 @@
 >>>> ![](https://image.slidesharecdn.com/mcl339-amazon-rekognition-vide-de8846c2-688b-4946-8880-43f1332b6243-316021058-171214230826/95/new-launch-amazon-rekognition-video-eliminates-manual-cataloging-of-video-which-is-expensive-errorprone-and-hard-to-scale-mcl339-reinvent-2017-12-638.jpg?cb=1513292923)
 >>>
 >>>>![](https://scontent-icn1-1.xx.fbcdn.net/v/t1.0-9/24131505_1500924256659769_8930734598577013048_n.jpg?_nc_cat=0&oh=48044b411841107f566aeae826e2ee32&oe=5B3C3126)
+>>> ##### USE Case #####
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-27-638.jpg?cb=1517358896)
+>>>
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-29-638.jpg?cb=1517358896)
+>>>
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-31-638.jpg?cb=1517358896)
+>> ### Kinesis ###
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-37-638.jpg?cb=1517358896)
+>>> ##### Basic #####
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-42-638.jpg?cb=1517358896)
+>>>  ##### SDK #####
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-43-638.jpg?cb=1517358896)
+>>> #### Parser Library ####
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-44-638.jpg?cb=1517358896)
+>>>  #### 예제 ####
+>>>>![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-45-638.jpg?cb=1517358896)
