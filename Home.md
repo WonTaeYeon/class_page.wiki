@@ -45,3 +45,7 @@
 >>>>![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-20-638.jpg?cb=1517358896)
 >>> ##### 필요성 #####
 >>>>![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-21-638.jpg?cb=1517358896)
+>>> ##### 예제 #####
+>>>> ![](https://image.slidesharecdn.com/aws-final-180119053235/95/aws-cloud-2018-aws-23-638.jpg?cb=1517358896)
+>>>
+>>>> ![](https://image.slidesharecdn.com/mcl339-amazon-rekognition-vide-de8846c2-688b-4946-8880-43f1332b6243-316021058-171214230826/95/new-launch-amazon-rekognition-video-eliminates-manual-cataloging-of-video-which-is-expensive-errorprone-and-hard-to-scale-mcl339-reinvent-2017-12-638.jpg?cb=1513292923)
