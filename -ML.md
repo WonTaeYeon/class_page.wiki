@@ -1,1 +1,0 @@
-[PPT](https://drive.google.com/open?id=1-2bBMKasnWGFQUihAhLWn6F0hXFO7iza)
